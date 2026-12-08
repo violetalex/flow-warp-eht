@@ -1,0 +1,20 @@
+# EHT 动态成像环境（WSL2 + conda-forge + pip）
+# 安装：conda env create -f environment.yml
+# 关键约束（来自 ehtim 官方说明）：
+#   - ehtim 是 PyPI-only 包（conda-forge 无）
+#   - pyNFFT 仅支持 numpy<=1.26.4、python<=3.11
+#   - pynfft 走 conda-forge（提供 NFFT3 + pyNFFT 二进制，避免源码编译）
+name: eht
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy=1.26.4
+  - scipy
+  - astropy
+  - matplotlib
+  - h5py
+  - pynfft
+  - pip
+  - pip:
+      - ehtim

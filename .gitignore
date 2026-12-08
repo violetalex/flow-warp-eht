@@ -1,0 +1,27 @@
+# top-level data and outputs (public EHT data are not bundled)
+/data/
+/outputs/
+
+# top-level documents / generated artifacts
+/docs/
+/configs/
+/env/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+# data formats
+*.uvfits
+*.fits
+*.npy
+*.npz
+*.png
+*.jpg
+*.log
+
+# archives / word
+*.docx
+*.tgz
+*.zip
